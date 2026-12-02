@@ -718,5 +718,14 @@
     "url": "https://open.spotify.com/track/2t5C9K8bQMCHXG0zdXRI12",
     "source": "https://open.spotify.com/embed/track/2t5C9K8bQMCHXG0zdXRI12",
     "verifiedAt": "2026-10-30"
+  },
+  {
+    "songId": "killa",
+    "title": "KILLA",
+    "artists": "YOASOBI",
+    "album": "KILLA",
+    "url": "https://open.spotify.com/track/62QKQ1q60ia1JdRq3z5QLe",
+    "source": "https://open.spotify.com/embed/album/67kLj3jphSXfZpTkPL5UsN",
+    "verifiedAt": "2026-12-02"
   }
 ]

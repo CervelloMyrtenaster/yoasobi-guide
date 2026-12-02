@@ -18,6 +18,22 @@ test('Sakihokore connects its release, first airing, MV, learning and recording 
  assert.equal(songIdForLyrics(learning.catalogKey),'sakihokore');
  assert.ok(learning.lines.length>0);
  assert.ok(song.sources.some(s=>s.url.endsWith('/news/586978')));
- for(const id of ['history-0311','history-0312'])assert.equal(history.find((r:ReturnType<typeof historySchema.parse>)=>r.id===id)!.status,'scheduled');
+ for(const id of ['history-0312'])assert.equal(history.find((r:ReturnType<typeof historySchema.parse>)=>r.id===id)!.status,'scheduled');
  assert.equal(history.find((r:ReturnType<typeof historySchema.parse>)=>r.id==='history-0078')!.date,'2026');
+});
+
+test('Tokyo Dome live release keeps the 27-track order separate from the 2024 show', () => {
+  const release = releaseSchema.parse(json('src/content/releases/chogenjitsu-tokyo-dome-live.json'));
+  assert.equal(release.kind, 'live-album');
+  if (release.kind !== 'live-album') throw new Error('Expected a live album');
+  assert.equal(release.date, '2026-11-04');
+  assert.equal(release.tracklistComplete, true);
+  const concert = json(`src/content/concerts/${release.concertId}.json`);
+  assert.equal(concert.date, '2024-11-10');
+  assert.deepEqual(release.tracks.filter(t => !t.songId).map(t => [t.position, t.title]), [[1, 'Opening'], [14, 'Band Session']]);
+  assert.deepEqual(release.tracks.flatMap(t => t.songId ? [t.songId] : []), concert.setlist.map((t: {songId: string}) => t.songId));
+  assert.equal(new Set(release.tracks.map(t => t.spotifyUrl)).size, 27);
+  const record = json('src/content/history/verified.json').find((item: {id: string}) => item.id === release.historyId);
+  assert.equal(record.status, 'released');
+  assert.equal(record.date, release.date);
 });

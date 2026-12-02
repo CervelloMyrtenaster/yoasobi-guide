@@ -13,7 +13,7 @@ const destinations = [
   {url:path(),label:'首頁',ids:[] as string[]},
   ...songs.filter(s=>s.id!==songId).map(s=>({url:path(`songs/${s.id}/`),label:`〈${s.data.titleJa}〉`,ids:[] as string[]})),
   ...Object.entries(pageLabels).map(([id,label])=>({url:path(`${id}/`),label,ids:[] as string[]})),
-  ...releases.filter(r=>r.data.tracks.some(t=>t.songId===songId)).map(r=>({url:path(`releases/${r.id}/`),label:r.data.title,ids:r.data.tracks.map(t=>t.songId)})),
+  ...releases.filter(r=>r.data.tracks.some(t=>t.songId===songId)).map(r=>({url:path(`releases/${r.id}/`),label:r.data.title,ids:r.data.tracks.flatMap(t=>t.songId?[t.songId]:[])})),
   ...concerts.filter(c=>c.data.setlist.some(t=>t.songId===songId)).map(c=>({url:path(`live/${c.id}/`),label:`${c.data.date} 歌單`,ids:c.data.setlist.map(t=>t.songId)})),
   ...listeningPaths.map(p=>({url:path(`listen/${p.id}/`),label:p.data.title,ids:listeningSongs(p,songs,history).map(i=>i.song.id)})).filter(p=>p.ids.includes(songId)),
   ...history.filter(r=>currentSong.data.historyIds.includes(r.id)||r.data.title===currentSong.data.titleJa).map(r=>({url:path(`history/${r.id}/`),label:r.data.title,ids:[]})),

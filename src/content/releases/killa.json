@@ -1,0 +1,30 @@
+{
+  "id": "killa",
+  "status": "published",
+  "updatedAt": "2026-12-02",
+  "title": "KILLA",
+  "kind": "single",
+  "date": "2026-11-11",
+  "historyId": "history-0316",
+  "spotifyUrl": "https://open.spotify.com/album/67kLj3jphSXfZpTkPL5UsN",
+  "summary": "魔猫よあ出道小說改編，Ayase、ツミキ共同編曲的配信單曲。",
+  "tracklistComplete": true,
+  "tracks": [
+    {
+      "position": 1,
+      "songId": "killa"
+    }
+  ],
+  "sources": [
+    {
+      "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+      "url": "https://www.yoasobi-music.jp/news/588500",
+      "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+    },
+    {
+      "title": "Spotify：KILLA 單曲",
+      "url": "https://open.spotify.com/album/67kLj3jphSXfZpTkPL5UsN",
+      "scope": "核對 YOASOBI 發行頁及唯一曲目。"
+    }
+  ]
+}

@@ -3,11 +3,53 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SourceList from '../../components/SourceList.astro';
 import { loadContent } from '../../lib/content';
 import { path } from '../../lib/paths';
-import {withContext} from '../../lib/navigation';
-export async function getStaticPaths() { const { releases } = await loadContent(); return releases.map(entry => ({ params: { id: entry.id }, props: { entry } })); }
-const { entry } = Astro.props; const { songs } = await loadContent();
+import { withContext } from '../../lib/navigation';
+
+export async function getStaticPaths() {
+  const { releases } = await loadContent();
+  return releases.map(entry => ({ params: { id: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { songs, concerts } = await loadContent();
+const data = entry.data;
+const live = data.kind === 'live-album';
+const concert = live ? concerts.find(c => c.id === data.concertId) : undefined;
+const title = data.kind === 'single' ? `${data.title}：單曲發行與曲目` : data.title;
 ---
-<BaseLayout title={entry.data.kind==='single'?`${entry.data.title}：單曲發行與曲目`:entry.data.title} description={entry.data.summary??`${entry.data.title} 的發行資料、收錄曲序與歌曲介紹。`}><div class="page-head"><a class="eyebrow" href={path('releases/')}>← 返回發行作品</a><p class="eyebrow">{entry.data.kind.toUpperCase()} / <time datetime={entry.data.date}>{entry.data.date}</time></p><h1>{entry.data.title}</h1><p class="lead">{entry.data.summary}</p></div><article class="prose">{entry.data.listeningNotes.length>0 && <section><h2>這一冊，怎麼聽？</h2>{entry.data.listeningNotes.map(note=><p>{note}</p>)}</section>}<h2>{entry.data.tracklistComplete?'完整曲目表':'本站已收錄曲目'}</h2><p class="muted">按官方曲序排列。點選曲名可閱讀原作、聆聽筆記與官方播放入口。</p><ol class="release-tracks">{entry.data.tracks.sort((a,b) => a.position-b.position).map(t => {
- const song=songs.find(s=>s.id===t.songId)!;
- return <li value={t.position} id={`song-${t.songId}`}><a href={withContext(path(`songs/${t.songId}/`),path(`releases/${entry.id}/`)+`#song-${t.songId}`)} lang={song.data.language==='ja'?'ja':song.data.language==='en'?'en':undefined}>{song.data.titleJa}</a><br/><small class="muted">{song.data.titleZh.text} · 首次音源發行 {song.data.releaseDate}</small></li>;
-})}</ol><p><a href={path('songs/')}>探索其他歌曲與版本 →</a></p><SourceList sources={entry.data.sources} updatedAt={entry.data.updatedAt}/></article></BaseLayout>
+<BaseLayout title={title} description={data.summary ?? `${data.title} 的發行資料、收錄曲序與歌曲介紹。`}>
+  <div class="page-head">
+    <a class="eyebrow" href={path('releases/')}>← 返回發行作品</a>
+    <p class="eyebrow">{live ? '現場專輯' : data.kind.toUpperCase()} / <time datetime={data.date}>{data.date}</time></p>
+    <h1>{data.title}</h1>
+    <p class="lead">{data.summary}</p>
+    {(data.spotifyUrl || concert || data.historyId) && <div class="actions">
+      {data.spotifyUrl && <a class="button" href={data.spotifyUrl} target="_blank" rel="noopener noreferrer">在 Spotify 聆聽 ↗</a>}
+      {concert && <a href={path(`live/${concert.id}/`)}>原場演出與歌單 →</a>}
+      {data.historyId && <a href={path(`history/${data.historyId}/`)}>發行紀錄 →</a>}
+    </div>}
+  </div>
+  <article class="prose">
+    {data.listeningNotes.length > 0 && <section><h2>{live ? '現場音源的聆聽重點' : '這一冊，怎麼聽？'}</h2>{data.listeningNotes.map(note => <p>{note}</p>)}</section>}
+    <h2>{data.tracklistComplete ? '完整曲目表' : '本站已收錄曲目'}{live && `（${data.tracks.length} 軌）`}</h2>
+    <p class="muted">{live ? '按 Spotify 發行曲序排列。每軌可開啟現場音源，另有原曲介紹供對照。' : '按官方曲序排列。點選曲名可閱讀原作、聆聽筆記與官方播放入口。'}</p>
+    <ol class="release-tracks">
+      {data.tracks.map(track => {
+        const song = songs.find(item => item.id === track.songId);
+        const trackId = song ? `song-${song.id}` : `track-${track.position}`;
+        const songUrl = song && withContext(path(`songs/${song.id}/`), path(`releases/${entry.id}/`) + `#${trackId}`);
+        return <li value={track.position} id={trackId}>
+          {'spotifyUrl' in track ? <>
+            <a href={track.spotifyUrl} target="_blank" rel="noopener noreferrer" lang="ja">{track.title} ↗</a>
+            {songUrl && <><br/><small><a href={songUrl}>閱讀原曲介紹 →</a></small></>}
+          </> : song && <>
+            <a href={songUrl} lang={song.data.language === 'other' ? undefined : song.data.language}>{song.data.titleJa}</a><br/>
+            <small class="muted">{song.data.titleZh.text} · 首次音源發行 {song.data.releaseDate}</small>
+          </>}
+        </li>;
+      })}
+    </ol>
+    <p><a href={path('songs/')}>探索其他歌曲與版本 →</a></p>
+    <SourceList sources={data.sources} updatedAt={data.updatedAt}/>
+  </article>
+</BaseLayout>

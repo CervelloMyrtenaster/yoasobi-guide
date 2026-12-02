@@ -1,7 +1,7 @@
 ---
 {
   "status": "published",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-02",
   "titleJa": "ミスター",
   "titleRomaji": "Misutā",
   "titleZh": {
@@ -49,6 +49,15 @@
       "title": "YOASOBI「ミスター」Official Music Video",
       "kind": "mv",
       "sourceUrl": "https://www.youtube.com/watch?v=2-c0DFt6vK4"
+    },
+    {
+      "youtubeId": "FHxUZlaKCTs",
+      "title": "YOASOBI「ミスター」 at 京セラドーム大阪【DOME TOUR 2024 超現実】",
+      "kind": "live",
+      "sourceUrl": "https://www.youtube.com/watch?v=FHxUZlaKCTs",
+      "publishedOn": "2026-11-01",
+      "scene": "concert",
+      "contextNote": "官方現行影片標題確認為京セラドーム大阪「超現實」演出，未標日期。"
     }
   ],
   "sources": [
