@@ -1,7 +1,7 @@
 ---
 {
   "status": "published",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-02",
   "titleJa": "ハルカ",
   "titleRomaji": "Haruka",
   "titleZh": {
@@ -126,6 +126,20 @@
         "title": "ORICON：2023-06-26 付串流榜與十四首累計里程碑",
         "url": "https://www.oricon.co.jp/news/2283718/full/",
         "scope": "正文註 8 明列各曲累計一億次的榜單付日；它不是 RIAJ 認證或全球播放量。"
+      }
+    },
+    {
+      "type": "chart",
+      "date": "2026-11-18",
+      "dateBasis": "Oricon 2026-11-23 付週榜於 11-18 發表",
+      "title": "Oricon 累積串流突破 4 億",
+      "description": "官方轉述該週榜累積 400,667,000 次，為團體第七首達門檻的作品。",
+      "institution": "Oricon",
+      "metric": "400,667,000 次",
+      "source": {
+        "title": "YOASOBI 官方：〈ハルカ〉Oricon 累積串流突破 4 億",
+        "url": "https://www.yoasobi-music.jp/news/588675",
+        "scope": "2026-11-18 發表，2026-11-23 付週榜累積 400,667,000 次。"
       }
     }
   ],

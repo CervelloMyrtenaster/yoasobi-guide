@@ -11,9 +11,18 @@ export async function loadContent() {
   for (const entry of [...releases, ...concerts, ...milestones, ...listeningPaths]) if (entry.id !== entry.data.id) throw new Error(`檔名與資料 ID 不一致：${entry.id}`);
   const checkSong = (id: string) => { if (!songIds.has(id)) throw new Error(`找不到已發布歌曲：${id}`); };
   for (const s of songs) { if (s.data.versionOf) checkSong(s.data.versionOf); s.data.relatedSongIds.forEach(checkSong); }
-  assertBidirectionalReferences(new Map(songs.map(s=>[s.id,s.data.releaseIds])),new Map(releases.map(r=>[r.id,r.data.tracks.map(t=>t.songId)])),'歌曲與發行作品');
+  assertBidirectionalReferences(new Map(songs.map(s=>[s.id,s.data.releaseIds])),new Map(releases.flatMap(r=>r.data.kind==='live-album'?[]:[[r.id,r.data.tracks.map(t=>t.songId)] as const])),'歌曲與發行作品');
   assertAcyclicReferences(new Map(songs.map(s=>[s.id,s.data.versionOf?[s.data.versionOf]:[]])),'歌曲版本');
   for (const r of releases) {
+    if(r.data.kind==='live-album'){
+      const data=r.data;
+      const concert=concerts.find(c=>c.id===data.concertId);
+      if(!concert || concert.data.eventStatus!=='completed' || concert.data.date>data.date) throw new Error(`現場音源的演出參照不符：${r.id}`);
+      for(const track of data.tracks) if(track.songId){
+        checkSong(track.songId);
+        if(!concert.data.setlist.some(item=>item.songId===track.songId)) throw new Error(`現場音源未對應原場歌單：${r.id} / ${track.songId}`);
+      }
+    }
     if(new Set(r.data.tracks.map(t=>t.position)).size!==r.data.tracks.length) throw new Error(`發行曲序重複：${r.id}`);
     if(r.data.tracklistComplete && r.data.tracks.some((t,i)=>t.position!==i+1)) throw new Error(`完整曲序不連續：${r.id}`);
   }
@@ -29,6 +38,10 @@ export async function loadContent() {
   }
   for (const m of milestones) m.data.songIds.forEach(checkSong);
   const history = new Map((await getCollection('history')).map(entry => [entry.id,entry]));
+  for(const release of releases) if(release.data.historyId) {
+    const record=history.get(release.data.historyId);
+    if(!record || record.data.status!=='released' || record.data.date!==release.data.date) throw new Error(`發行與歷史紀錄不一致：${release.id}`);
+  }
   for(const record of history.values()) for(const id of record.data.setlistIds) if(!concerts.some(c=>c.id===id)) throw new Error(`找不到歷史引用的歌單：${record.id} / ${id}`);
   for(const record of history.values()) for(const id of record.data.setlistIds) {
     const concert=concerts.find(c=>c.id===id)!;

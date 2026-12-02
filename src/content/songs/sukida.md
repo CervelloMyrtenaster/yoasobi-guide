@@ -1,7 +1,7 @@
 ---
 {
   "status": "published",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-02",
   "titleJa": "好きだ",
   "titleRomaji": "Suki da",
   "titleZh": {
@@ -66,6 +66,15 @@
       "contextNote": "日期僅採影片標題明載；沒有日期或跨日標題時，不選定某一天。",
       "scene": "festival",
       "performedOn": "2022-08-06"
+    },
+    {
+      "youtubeId": "tY9mvxt8vWw",
+      "title": "YOASOBI「好きだ」at 東京ドーム【DOME TOUR 2024 超現実】",
+      "kind": "live",
+      "sourceUrl": "https://www.youtube.com/watch?v=tY9mvxt8vWw",
+      "publishedOn": "2026-10-31",
+      "scene": "concert",
+      "contextNote": "官方公告指出錄於 2024-11-10 東京巨蛋。"
     }
   ],
   "sources": [

@@ -27,7 +27,26 @@ export const songSchema = z.object({
 }).strict();
 export type Song = z.infer<typeof songSchema>;
 export const articleSchema = z.object({ ...common, title: z.string(), summary: z.string(), order: z.number().default(0) });
-export const releaseSchema = z.object({ ...common, id, title: z.string(), kind: z.enum(['album', 'ep', 'single']), date: isoDate, summary: z.string().optional(), listeningNotes: z.array(z.string()).default([]), tracklistComplete: z.boolean().default(false), tracks: z.array(z.object({ songId: id, position: z.number().int().positive() })) });
+const releaseBase = z.object({
+  ...common, id, title: z.string(), date: isoDate, summary: z.string().optional(),
+  listeningNotes: z.array(z.string()).default([]), tracklistComplete: z.boolean().default(false),
+  historyId: id.optional(),
+  spotifyUrl: z.url().regex(/^https:\/\/open\.spotify\.com\/album\/[A-Za-z0-9]{22}$/).optional(),
+});
+const trackPosition = z.number().int().positive();
+export const releaseSchema = z.discriminatedUnion('kind', [
+  releaseBase.extend({
+    kind: z.enum(['album', 'ep', 'single']),
+    tracks: z.array(z.object({ songId: id, position: trackPosition })),
+  }),
+  releaseBase.extend({
+    kind: z.literal('live-album'), concertId: id,
+    tracks: z.array(z.object({
+      songId: id.optional(), position: trackPosition, title: z.string().min(1),
+      spotifyUrl: z.url().regex(/^https:\/\/open\.spotify\.com\/track\/[A-Za-z0-9]{22}$/),
+    })).min(1),
+  }),
+]);
 export const milestoneSchema = z.object({ ...common, id, date: isoDate, title: z.string(), summary: z.string(), kind: z.enum(['formation', 'release', 'live']), songIds: z.array(id).default([]) });
 export const concertSchema = z.object({
   ...common, id, title: z.string(), date: isoDate, country: z.string(), city: z.string(), venue: z.string(), tourId: id.optional(),

@@ -1,0 +1,196 @@
+{
+  "id": "chogenjitsu-tokyo-dome-live",
+  "status": "published",
+  "updatedAt": "2026-12-02",
+  "title": "YOASOBI 5th ANNIVERSARY DOME LIVE 2024 “超現実” at TOKYO DOME",
+  "kind": "live-album",
+  "date": "2026-11-04",
+  "historyId": "history-0311",
+  "concertId": "chogenjitsu-tokyo-2024-11-10",
+  "spotifyUrl": "https://open.spotify.com/album/3JIymeKAqCtQidOcorfNpA",
+  "summary": "2024-11-10 東京巨蛋「超現實」第二晚的現場錄音。2026-11-04 配信，收錄 27 軌，約 110 分鐘。",
+  "listeningNotes": [
+    "發行曲序將 Opening 與 Band Session 各分成一軌，因此共 27 軌；本站同一場的演出歌單列 25 首歌曲。",
+    "想聽演出如何起步，可從 Opening 接到〈セブンティーン〉；想聽樂團銜接到主唱，則從 Band Session 接到〈勇者〉。"
+  ],
+  "tracklistComplete": true,
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Opening",
+      "spotifyUrl": "https://open.spotify.com/track/5mdwaHU1TSeXx71aWljPbp"
+    },
+    {
+      "position": 2,
+      "title": "セブンティーン",
+      "songId": "seventeen",
+      "spotifyUrl": "https://open.spotify.com/track/3sXhJ8TdYplWMyS0Fu56rF"
+    },
+    {
+      "position": 3,
+      "title": "祝福",
+      "songId": "shukufuku",
+      "spotifyUrl": "https://open.spotify.com/track/3ZPS5Gx7ZUSl747KXeCr4O"
+    },
+    {
+      "position": 4,
+      "title": "怪物",
+      "songId": "kaibutsu",
+      "spotifyUrl": "https://open.spotify.com/track/2iTzUsm4RgnNaiJyPTdKbE"
+    },
+    {
+      "position": 5,
+      "title": "UNDEAD",
+      "songId": "undead",
+      "spotifyUrl": "https://open.spotify.com/track/2fNTcl1QFyapxtwcfvpnxr"
+    },
+    {
+      "position": 6,
+      "title": "ハルジオン",
+      "songId": "halzion",
+      "spotifyUrl": "https://open.spotify.com/track/2GTqelZxtbA3YZAuK2aYVP"
+    },
+    {
+      "position": 7,
+      "title": "好きだ",
+      "songId": "sukida",
+      "spotifyUrl": "https://open.spotify.com/track/2IWT34g0Tj4DadLOLTxnQM"
+    },
+    {
+      "position": 8,
+      "title": "もう少しだけ",
+      "songId": "mou-sukoshi-dake",
+      "spotifyUrl": "https://open.spotify.com/track/1rZQJgYwMNBvUBpgJfMxtA"
+    },
+    {
+      "position": 9,
+      "title": "海のまにまに",
+      "songId": "umi-no-manimani",
+      "spotifyUrl": "https://open.spotify.com/track/5tL7hSUqcmyHz3Cyv4QvTZ"
+    },
+    {
+      "position": 10,
+      "title": "優しい彗星",
+      "songId": "yasashii-suisei",
+      "spotifyUrl": "https://open.spotify.com/track/3AtujQU2zodIvdigAbU9oX"
+    },
+    {
+      "position": 11,
+      "title": "たぶん",
+      "songId": "tabun",
+      "spotifyUrl": "https://open.spotify.com/track/5vDgo75JiRSVVpDG6N4Sls"
+    },
+    {
+      "position": 12,
+      "title": "ハルカ",
+      "songId": "haruka",
+      "spotifyUrl": "https://open.spotify.com/track/6gpQSAJadwshC4nCMcdmbO"
+    },
+    {
+      "position": 13,
+      "title": "New me",
+      "songId": "new-me",
+      "spotifyUrl": "https://open.spotify.com/track/444fl7XZ9QQIHZDzSY8yfL"
+    },
+    {
+      "position": 14,
+      "title": "Band Session",
+      "spotifyUrl": "https://open.spotify.com/track/0j9tLIeFaBJWbR84WADyb6"
+    },
+    {
+      "position": 15,
+      "title": "勇者",
+      "songId": "yuusha",
+      "spotifyUrl": "https://open.spotify.com/track/3OlMukkuwqiJOacFVXZEX8"
+    },
+    {
+      "position": 16,
+      "title": "あの夢をなぞって",
+      "songId": "ano-yume-wo-nazotte",
+      "spotifyUrl": "https://open.spotify.com/track/77ywEYtY33qc1X8mxYruUj"
+    },
+    {
+      "position": 17,
+      "title": "三原色",
+      "songId": "sangenshoku",
+      "spotifyUrl": "https://open.spotify.com/track/4J7efAtqfe9K1SnHyiC9AU"
+    },
+    {
+      "position": 18,
+      "title": "アイドル",
+      "songId": "idol",
+      "spotifyUrl": "https://open.spotify.com/track/69YvJ52JQqBaYdW9ODwTPt"
+    },
+    {
+      "position": 19,
+      "title": "モノトーン",
+      "songId": "monotone",
+      "spotifyUrl": "https://open.spotify.com/track/4lCYPgESpiRoHlDazl9vPi"
+    },
+    {
+      "position": 20,
+      "title": "アンコール",
+      "songId": "encore",
+      "spotifyUrl": "https://open.spotify.com/track/15Bmv1aIR4Io7pqKtI6EIB"
+    },
+    {
+      "position": 21,
+      "title": "HEART BEAT",
+      "songId": "heart-beat",
+      "spotifyUrl": "https://open.spotify.com/track/3JpGOwBm6YWeJD1WLWk7X5"
+    },
+    {
+      "position": 22,
+      "title": "ラブレター",
+      "songId": "love-letter",
+      "spotifyUrl": "https://open.spotify.com/track/14g9VVgBv2peYgCnnDRhGN"
+    },
+    {
+      "position": 23,
+      "title": "アドベンチャー",
+      "songId": "adventure",
+      "spotifyUrl": "https://open.spotify.com/track/5CuFSolyGPdovGiWDHKiq8"
+    },
+    {
+      "position": 24,
+      "title": "ツバメ",
+      "songId": "tsubame",
+      "spotifyUrl": "https://open.spotify.com/track/1KNT1FNDAQrRD4digxxABO"
+    },
+    {
+      "position": 25,
+      "title": "群青",
+      "songId": "gunjo",
+      "spotifyUrl": "https://open.spotify.com/track/1wuETxFFUCQwdcnUVPhoiC"
+    },
+    {
+      "position": 26,
+      "title": "舞台に立って",
+      "songId": "butai-ni-tatte",
+      "spotifyUrl": "https://open.spotify.com/track/2SCxLCS9Bzg6Jegh0N1KfB"
+    },
+    {
+      "position": 27,
+      "title": "夜に駆ける",
+      "songId": "yoru-ni-kakeru",
+      "spotifyUrl": "https://open.spotify.com/track/5qFDldybJhuKKZ5AjFwXi5"
+    }
+  ],
+  "sources": [
+    {
+      "title": "YOASOBI 官方：東京巨蛋「超現實」現場音源及影片公告",
+      "url": "https://www.yoasobi-music.jp/news/588092",
+      "scope": "2026-11-04 配信、2024-11-10 東京巨蛋第二場錄音，以及四支影片的公開計畫。"
+    },
+    {
+      "title": "Spotify：「超現實」東京巨蛋現場專輯",
+      "url": "https://open.spotify.com/album/3JIymeKAqCtQidOcorfNpA",
+      "scope": "核對完整 27 軌、順序及每軌連結。"
+    },
+    {
+      "title": "Apple Music：東京巨蛋「超現實」現場專輯",
+      "url": "https://music.apple.com/us/album/yoasobi-5th-anniversary-dome-live-2024-%E8%B6%85%E7%8F%BE%E5%AE%9F-at-tokyo-dome/6826993131",
+      "scope": "核對 2026-11-04 已發行、27 軌與約 110 分鐘。"
+    }
+  ]
+}

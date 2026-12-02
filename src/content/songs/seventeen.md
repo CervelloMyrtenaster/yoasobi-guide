@@ -1,7 +1,7 @@
 ---
 {
   "status": "published",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-02",
   "titleJa": "セブンティーン",
   "titleRomaji": "Sebuntīn",
   "titleZh": {
@@ -60,6 +60,16 @@
       "scene": "concert",
       "performedOn": "2024-11-10",
       "concertId": "chogenjitsu-tokyo-2024-11-10"
+    },
+    {
+      "youtubeId": "cfjBo41Pyhc",
+      "title": "YOASOBI「セブンティーン」at OVO ARENA WEMBLEY 【2025.6.9】",
+      "kind": "live",
+      "sourceUrl": "https://www.youtube.com/watch?v=cfjBo41Pyhc",
+      "publishedOn": "2026-10-30",
+      "scene": "concert",
+      "performedOn": "2025-06-09",
+      "concertId": "wembley-2025-06-09"
     }
   ],
   "sources": [

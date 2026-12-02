@@ -15,6 +15,7 @@ const all = await loadHistory();
 const shows = all.filter(e=>data.showIds.includes(e.id));
 const content=await loadContent();
 const relatedSongs=content.songs.filter(s=>s.data.historyIds.includes(entry.id));
+const relatedReleases=content.releases.filter(r=>r.data.historyId===entry.id);
 const setlists=content.concerts.filter(c=>data.setlistIds.includes(c.id));
 const archive = liveTypes.has(data.type) ? 'live/' : releaseTypes.has(data.type) ? 'releases/' : 'history/';
 const archiveLabel = archive === 'live/' ? 'LIVE 演出' : archive === 'releases/' ? '發行作品' : '歷史時間軸';
@@ -29,6 +30,7 @@ const archiveLabel = archive === 'live/' ? 'LIVE 演出' : archive === 'releases
       {data.venue && <><dt>場館</dt><dd>{data.venue}</dd></>}
     </dl>
     <p>{data.description}</p>
+    {relatedReleases.map(release=><p><a href={path(`releases/${release.id}/`)}>查看發行詳情與曲目 →</a></p>)}
     {setlists.length>0 && <section class="callout"><h2>已刊載歌單</h2>{setlists.map(c=><p><a href={path(`live/${c.id}/`)}>閱讀本場 {c.data.setlist.length} 首曲序與歌曲介紹 →</a></p>)}</section>}
     {relatedSongs.length>0 && <section class="callout"><h2>閱讀歌曲介紹</h2>{relatedSongs.map(song=><p><a href={path(`songs/${song.id}/`)}>{song.data.titleJa}：原作、聆聽筆記與官方播放入口 →</a></p>)}</section>}
     {shows.length>0 && <section><h2>已收錄場次</h2><p>巡演與場次分開保存；巡演本身不另外計算為一場演出。</p><ul>{shows.map(show=><li><time datetime={show.data.date}>{show.data.date}</time> · <a href={path(`history/${show.id}/`)}>{show.data.venue ?? show.data.title}</a> · {historyStatuses[show.data.status]}</li>)}</ul></section>}

@@ -1,45 +1,54 @@
 ---
 status: published
-updatedAt: '2026-10-30'
+updatedAt: '2026-12-02'
 title: 新作與相關發行
-summary: 從新曲、現場音源與製作消息，接續認識 YOASOBI；已發行與未來預告分開呈現。
+summary: 近期的配信單曲、現場專輯、MV 與巡演消息，附發行與演出的原始來源。
 sources:
+  - title: YOASOBI 官方：KILLA 正式發行
+    url: https://www.yoasobi-music.jp/news/588500
+    scope: 2026-11-11 配信與大阪現場影片
+  - title: THE FIRST TIMES：KILLA 官方 MV 公開
+    url: https://www.thefirsttimes.jp/news/0000927950/
+    scope: 11/28 發布及影片製作團隊
+  - title: YOASOBI 官方：超現實現場音源與四首影片
+    url: https://www.yoasobi-music.jp/news/588092
+    scope: 2026-11-04 發行，2024-11-10 錄音
+  - title: Spotify：超現實東京巨蛋現場專輯
+    url: https://open.spotify.com/album/3JIymeKAqCtQidOcorfNpA
+    scope: 27 軌發行曲序
+  - title: YOASOBI 官方：超惑星 11 城巡演與高陽最終場
+    url: https://www.yoasobi-music.jp/news/588606
+    scope: 正式巡演名稱及各城市日程
+  - title: YOASOBI 官方：東京巨蛋場外活動公告
+    url: https://www.yoasobi-music.jp/news/589039
+    scope: 12/1 公告與 12/5、12/6 的東京場
   - title: YOASOBI 官方：咲き誇れ正式發行
     url: https://www.yoasobi-music.jp/news/587530
-    scope: 2026-10-14 配信與 MV 資訊
-  - title: YOASOBI 官方：超現實現場音源與四首影片公開企劃
-    url: https://www.yoasobi-music.jp/news/588092
-    scope: 2026-11-04 預定發行；影片公布日與演出日分開
-  - title: YOASOBI 官方：KILLA 原作書籍發售
-    url: https://www.yoasobi-music.jp/news/587714
-    scope: 2026-10-16 書籍已發售，歌曲仍為年內預告
-  - title: YOASOBI 官方：咲き誇れ初播與原作公開
-    url: https://www.yoasobi-music.jp/news/587191
-    scope: 初播日期、NHK 電視劇合作與綿矢りさ原作
-  - title: YOASOBI 官方：KILLA 年內發行預告
-    url: https://www.yoasobi-music.jp/news/587223
-    scope: 僅公布 2026 年內發行；原作與作者、小說發售日
+    scope: 2026-10-14 配信與 MV
   - title: The Orchard Japan：MIKUNOYOASOBI 配信
     url: https://prtimes.jp/main/html/rd/p/000000765.000055377.html
-    scope: 2021-01-06 限定販售、2023-09-21 配信；初音未來翻唱版本
+    scope: 2021-01-06 限定販售、2023-09-21 配信
 ---
-## 已發行：咲き誇れ / Sakihokore
-
-完整音源於 **2026-10-14** 配信，同日公開官方 MV；**2026-09-28** 是《ブラッサム》電視首播日。歌曲以綿矢りさ《桜（はな）の命は不滅なり》為原作，加入管弦樂、合唱、拍手與踏步的現場錄音。
-
-前往[歌曲頁](../songs/sakihokore/)閱讀製作與故事背景、觀看 MV、開啟 Spotify，或使用提供的逐行日語學習檔。[官方發行資訊](https://www.yoasobi-music.jp/news/587530)
-
-## 預定 2026-11-04：東京巨蛋「超現實」現場音源
-
-官方於 **2026-10-29** 宣布配信 2024-11-10 東京巨蛋 Day2 的現場音源。這是既有演出的音源發行，並非新的演出日期；截至 **2026-10-30** 尚未發行。可先對照[當晚歌單](../live/chogenjitsu-tokyo-2024-11-10/)。[官方公告](https://www.yoasobi-music.jp/news/588092)
-
-同一公告也安排 10/29 至 11/1 連續公開「はじめての」四首歌的現場影片。[〈海のまにまに〉](../songs/umi-no-manimani/#live-videos)已補入歌曲頁；〈好きだ〉與〈ミスター〉的後續影片仍依公告時程等待，不提前標示已公開。
-
 ## KILLA
 
-官方於 **2026-10-01** 公告預計 **2026** 年內發行，月份與日期尚未公布。原作為魔猫よあ的《センパイを殺したいので女装する》，來自「はじめての」文藝部作家培育企劃。小說已於 **2026-10-16** 發售；書籍發售日不等於歌曲發行日。
+**2026-11-11 配信**，原作是魔猫よあ的出道小說《センパイを殺したいので女装する》。Ayase 負責詞曲，與ツミキ共同編曲。前往[歌曲頁](../songs/killa/)看 11/28 公開的正式 MV、聽大阪現場版，或從[單曲發行頁](../releases/killa/)前往 Spotify。
 
-新作資料在正式發行後才納入[已發行歌曲目錄](../songs/)。目前可從[官方後續公告](https://www.yoasobi-music.jp/news/587714)了解已出版小說與合作企劃，歌曲發行日仍未明定。
+## 東京巨蛋「超現實」現場專輯
+
+**2026-11-04 配信**。音源錄於 2024-11-10 東京巨蛋第二晚，完整發行曲序包含 25 首歌曲、Opening 與 Band Session。[專輯頁](../releases/chogenjitsu-tokyo-dome-live/)提供 27 軌發行曲序、原曲介紹及 Spotify 連結。
+
+「はじめての」文庫發售紀念的四支現場影片已補入歌曲頁：[〈海のまにまに〉](../songs/umi-no-manimani/#live-videos)、[〈セブンティーン〉](../songs/seventeen/#live-videos)、[〈好きだ〉](../songs/sukida/#live-videos)和[〈ミスター〉](../songs/mister/#live-videos)。
+
+## 咲き誇れ / Sakihokore
+
+**2026-10-14 配信**，與 9/28 晨間劇《ブラッサム》首播分開記錄。在[歌曲頁](../songs/sakihokore/)可閱讀綿矢りさ的原作與管弦樂錄音背景，並觀看官方 MV。
+
+## 巡演與新聞
+
+- **2026-12-01**，官方公布「超惑星」12/5、12/6 東京巨蛋兩場的場外活動與物販安排。[東京場公告](https://www.yoasobi-music.jp/news/589039)
+- **2026-11-18**，官方轉述 Oricon 週榜，[〈ハルカ〉](../songs/haruka/#achievements)累積串流突破 4 億次。
+- **2026-11-16**，官方確認「超惑星」最終場為 2027-04-17 韓國高陽。香港、墨爾本、雪梨等場次已加入[11 城巡演紀錄](../history/history-0276/)。
+- **2026-11-13**，第 77 屆 NHK 紅白公布 YOASOBI 出場。演出預定於 12/31，本站尚未收錄演唱曲目。[歷史紀錄](../history/history-0319/)
 
 ## MIKUNOYOASOBI：相關作品的另一種聲音
 

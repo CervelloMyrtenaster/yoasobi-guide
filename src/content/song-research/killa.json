@@ -1,0 +1,101 @@
+{
+  "id": "killa",
+  "songId": "killa",
+  "status": "published",
+  "updatedAt": "2026-12-02",
+  "sources": [
+    {
+      "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+      "url": "https://www.yoasobi-music.jp/news/588500",
+      "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+    },
+    {
+      "title": "水鈴社：魔猫よあ《センパイを殺したいので女装する》",
+      "url": "https://www.suirinsha.co.jp/books/detail/24",
+      "scope": "書籍資料、作者及出版社提供的情節簡介。"
+    },
+    {
+      "title": "THE FIRST TIMES：〈KILLA〉官方 MV 公開",
+      "url": "https://www.thefirsttimes.jp/news/0000927950/",
+      "scope": "2026-11-28 公開日期、製作團隊及實拍與動畫的呈現方式。"
+    }
+  ],
+  "notes": [
+    {
+      "area": "creation",
+      "title": "「はじめての」文藝部與出道作",
+      "text": "魔猫よあ是第一期成員；2026-10-16 出版的小說為作者出道作，後改編成〈KILLA〉。原作以少年靠近學姊理想中的形象為敘事主軸。",
+      "sources": [
+        {
+          "title": "水鈴社：魔猫よあ《センパイを殺したいので女装する》",
+          "url": "https://www.suirinsha.co.jp/books/detail/24",
+          "scope": "書籍資料、作者及出版社提供的情節簡介。"
+        },
+        {
+          "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+          "url": "https://www.yoasobi-music.jp/news/588500",
+          "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+        }
+      ]
+    },
+    {
+      "area": "mv",
+      "title": "封面角色與實拍、動畫的分工",
+      "text": "「擬態するメタ」製作正式 MV，已先用影片中的學姊形象作為單曲封面。11/11 的大阪現場影片和 11/28 的正式 MV 為不同影像。",
+      "sources": [
+        {
+          "title": "THE FIRST TIMES：〈KILLA〉官方 MV 公開",
+          "url": "https://www.thefirsttimes.jp/news/0000927950/",
+          "scope": "2026-11-28 公開日期、製作團隊及實拍與動畫的呈現方式。"
+        },
+        {
+          "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+          "url": "https://www.yoasobi-music.jp/news/588500",
+          "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "role": "詞曲",
+      "name": "Ayase",
+      "source": {
+        "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+        "url": "https://www.yoasobi-music.jp/news/588500",
+        "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+      },
+      "scope": "〈KILLA〉的官方製作署名"
+    },
+    {
+      "role": "共同編曲",
+      "name": "ツミキ、Ayase",
+      "source": {
+        "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+        "url": "https://www.yoasobi-music.jp/news/588500",
+        "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+      },
+      "scope": "〈KILLA〉的官方製作署名"
+    },
+    {
+      "role": "歌唱",
+      "name": "ikura",
+      "source": {
+        "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+        "url": "https://www.yoasobi-music.jp/news/588500",
+        "scope": "2026-11-11 發行、原作與製作署名，及現場影片的公開日期。"
+      },
+      "scope": "〈KILLA〉的官方製作署名"
+    },
+    {
+      "role": "MV 製作",
+      "name": "擬態するメタ（しまぐち ニケ、Bivi）",
+      "source": {
+        "title": "THE FIRST TIMES：〈KILLA〉官方 MV 公開",
+        "url": "https://www.thefirsttimes.jp/news/0000927950/",
+        "scope": "2026-11-28 公開日期、製作團隊及實拍與動畫的呈現方式。"
+      },
+      "scope": "〈KILLA〉的官方製作署名"
+    }
+  ]
+}

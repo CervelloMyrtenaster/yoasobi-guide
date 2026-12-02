@@ -4,7 +4,7 @@ interface Props {song:CollectionEntry<'songs'>}
 const {song}=Astro.props;const {releases,concerts}=await loadContent();const history=await loadHistory();
 const events=[
  {date:song.data.releaseDate,title:'首次音源發行',kind:'發行',href:path(`songs/${song.id}/`),note:song.data.dateNotes??song.data.summary},
- ...releases.filter(r=>song.data.releaseIds.includes(r.id)).map(r=>({date:r.data.date,title:r.data.title,kind:'收錄 EP',href:path(`releases/${r.id}/`),note:`曲序 ${r.data.tracks.find(t=>t.songId===song.id)?.position}`})),
+ ...releases.filter(r=>song.data.releaseIds.includes(r.id)).map(r=>({date:r.data.date,title:r.data.title,kind:'發行與收錄',href:path(`releases/${r.id}/`),note:`曲序 ${r.data.tracks.find(t=>t.songId===song.id)?.position}`})),
  ...history.filter(r=>song.data.historyIds.includes(r.id)&&r.data.date!==song.data.releaseDate).map(r=>({date:r.data.date,title:r.data.title,kind:'歷史紀錄',href:path(`history/${r.id}/`),note:r.data.description})),
  ...song.data.achievements.map(a=>({date:a.date,title:a.title,kind:a.type==='certification'?'認證':a.type==='chart'?'榜單':'獎項／提名',href:a.source.url,note:a.dateBasis})),
  ...concerts.filter(c=>c.data.setlist.some(t=>t.songId===song.id)).map(c=>({date:c.data.date,title:c.data.title,kind:'歌單',href:path(`live/${c.id}/`),note:`${c.data.country} · ${c.data.venue}`})),

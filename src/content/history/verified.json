@@ -7158,23 +7158,28 @@
   },
   {
     "id": "history-0078",
-    "title": "KILLA 發行預告",
+    "title": "KILLA 最初發行預告",
     "type": "release_announcement",
     "date": "2026",
     "year": 2026,
     "datePrecision": "year",
     "location": null,
     "venue": null,
-    "description": "官方10/1宣布年內發行，尚無月日；原作魔猫よあ《センパイを殺したいので女装する》。",
+    "description": "2026-10-01 官方先公告年內發行；未定月日是當時狀態。完整音源後於 2026-11-11 配信。",
     "sources": [
       {
         "title": "結成7周年！\r\n作家発掘・育成プロジェクト“『はじめての』文芸部”発の新曲「KILLA」年内リリース決定！＆原作小説『センパイを殺したいので女装する』が10/16(金)に発売決定！",
         "url": "https://www.yoasobi-music.jp/news/587223",
         "scope": "已核對來源正文中的本筆事實；不保證資料庫已窮盡所有活動。"
+      },
+      {
+        "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+        "url": "https://www.yoasobi-music.jp/news/588500",
+        "scope": "已核對來源正文中的本筆事實；不保證資料庫已窮盡所有活動。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
+    "verifiedAt": "2026-12-02",
     "status": "announced",
     "dateBasis": "announced_release_year",
     "verificationScope": "已核對來源正文中的本筆事實；不保證資料庫已窮盡所有活動。",
@@ -8131,7 +8136,7 @@
   },
   {
     "id": "history-0113",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-10-24",
     "year": 2026,
@@ -8154,10 +8159,15 @@
         "title": "Livedoor：超惑星大阪開幕事後報導",
         "url": "https://news.livedoor.com/article/detail/32651643/",
         "scope": "官方事後說明支持兩晚開幕，不自公告推定逐場曲序。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "官方事後說明支持兩晚開幕，不自公告推定逐場曲序。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-02",
     "status": "performed",
     "dateBasis": "official_schedule",
     "verificationScope": "官方事後說明支持兩晚開幕，不自公告推定逐場曲序。",
@@ -8167,15 +8177,15 @@
   },
   {
     "id": "history-0276",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour",
     "date": "2026-10-24",
     "year": 2026,
     "datePrecision": "day",
-    "endDate": "2027-02-20",
+    "endDate": "2027-04-17",
     "location": null,
     "venue": null,
-    "description": "2026-10-24、10-25 大阪場已開幕，後續日本及亞洲場次仍依各場日程標示；巡演群組不重複計算場次。",
+    "description": "巡演正式擴展為亞洲與大洋洲 11 城，從大阪開幕至韓國高陽最終場。各場狀態以個別紀錄為準。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN SINGAPORE",
@@ -8196,10 +8206,15 @@
         "title": "『YOASOBI ARENA TOUR 2023 “電光石火”』より「アイドル」ライブ映像がYouTube再生数1億回を突破！",
         "url": "https://www.yoasobi-music.jp/news/588079",
         "scope": "已核對來源正文中的本筆事實；不保證資料庫已窮盡所有活動。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對來源正文中的本筆事實；不保證資料庫已窮盡所有活動。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-02",
     "status": "documented",
     "dateBasis": "official_schedule_range",
     "verificationScope": "已核對來源正文中的本筆事實；不保證資料庫已窮盡所有活動。",
@@ -8217,13 +8232,18 @@
       "history-0119",
       "history-0120",
       "history-0121",
-      "history-0122"
+      "history-0122",
+      "history-0320",
+      "history-0321",
+      "history-0322",
+      "history-0323",
+      "history-0324"
     ],
     "setlistIds": []
   },
   {
     "id": "history-0114",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-10-25",
     "year": 2026,
@@ -8241,10 +8261,15 @@
         "title": "『YOASOBI ARENA TOUR 2023 “電光石火”』より「アイドル」ライブ映像がYouTube再生数1億回を突破！",
         "url": "https://www.yoasobi-music.jp/news/588079",
         "scope": "官方事後說明支持兩晚開幕，不自公告推定逐場曲序。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "官方事後說明支持兩晚開幕，不自公告推定逐場曲序。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-02",
     "status": "performed",
     "dateBasis": "official_schedule",
     "verificationScope": "官方事後說明支持兩晚開幕，不自公告推定逐場曲序。",
@@ -8254,24 +8279,29 @@
   },
   {
     "id": "history-0115",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-11-07",
     "year": 2026,
     "datePrecision": "day",
     "location": "愛知県",
     "venue": "バンテリンドーム ナゴヤ",
-    "description": "官方演出清單所列場次。",
+    "description": "官方 11/16 公告將本場列為已結束，未刊載逐曲歌單。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
-    "status": "scheduled",
+    "verifiedAt": "2026-12-02",
+    "status": "performed",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
     "conflictNotes": [],
@@ -8280,24 +8310,29 @@
   },
   {
     "id": "history-0116",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-11-08",
     "year": 2026,
     "datePrecision": "day",
     "location": "愛知県",
     "venue": "バンテリンドーム ナゴヤ",
-    "description": "官方演出清單所列場次。",
+    "description": "官方 11/16 公告將本場列為已結束，未刊載逐曲歌單。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
-    "status": "scheduled",
+    "verifiedAt": "2026-12-02",
+    "status": "performed",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
     "conflictNotes": [],
@@ -8306,24 +8341,29 @@
   },
   {
     "id": "history-0117",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-11-14",
     "year": 2026,
     "datePrecision": "day",
     "location": "北海道",
     "venue": "大和ハウス プレミストドーム",
-    "description": "官方演出清單所列場次。",
+    "description": "官方 11/16 公告將本場列為已結束，未刊載逐曲歌單。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
-    "status": "scheduled",
+    "verifiedAt": "2026-12-02",
+    "status": "performed",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
     "conflictNotes": [],
@@ -8332,24 +8372,29 @@
   },
   {
     "id": "history-0118",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-11-15",
     "year": 2026,
     "datePrecision": "day",
     "location": "北海道",
     "venue": "大和ハウス プレミストドーム",
-    "description": "官方演出清單所列場次。",
+    "description": "官方 11/16 公告將本場列為已結束，未刊載逐曲歌單。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
-    "status": "scheduled",
+    "verifiedAt": "2026-12-02",
+    "status": "performed",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
     "conflictNotes": [],
@@ -8358,24 +8403,29 @@
   },
   {
     "id": "history-0119",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-11-28",
     "year": 2026,
     "datePrecision": "day",
     "location": "福岡県",
     "venue": "みずほpaypayドーム福岡",
-    "description": "官方演出清單所列場次。",
+    "description": "官方日程所列日期已過，本站尚未建立逐場事後證據。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
-    "status": "scheduled",
+    "verifiedAt": "2026-12-02",
+    "status": "listed_past",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
     "conflictNotes": [],
@@ -8384,24 +8434,29 @@
   },
   {
     "id": "history-0120",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-11-29",
     "year": 2026,
     "datePrecision": "day",
     "location": "福岡県",
     "venue": "みずほpaypayドーム福岡",
-    "description": "官方演出清單所列場次。",
+    "description": "官方日程所列日期已過，本站尚未建立逐場事後證據。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
-    "status": "scheduled",
+    "verifiedAt": "2026-12-02",
+    "status": "listed_past",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
     "conflictNotes": [],
@@ -8410,23 +8465,28 @@
   },
   {
     "id": "history-0121",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-12-05",
     "year": 2026,
     "datePrecision": "day",
     "location": "東京都",
     "venue": "東京ドーム",
-    "description": "官方演出清單所列場次。",
+    "description": "12/1 官方公告確認演出時間與東京巨蛋場外活動。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：東京巨蛋公演及場外活動",
+        "url": "https://www.yoasobi-music.jp/news/589039",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
+    "verifiedAt": "2026-12-02",
     "status": "scheduled",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
@@ -8436,23 +8496,28 @@
   },
   {
     "id": "history-0122",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星”",
     "type": "tour_show",
     "date": "2026-12-06",
     "year": 2026,
     "datePrecision": "day",
     "location": "東京都",
     "venue": "東京ドーム",
-    "description": "官方演出清單所列場次。",
+    "description": "12/1 官方公告確認演出時間與東京巨蛋場外活動。",
     "sources": [
       {
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
         "url": "https://www.yoasobi-music.jp/live/54776",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：東京巨蛋公演及場外活動",
+        "url": "https://www.yoasobi-music.jp/news/589039",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
+    "verifiedAt": "2026-12-02",
     "status": "scheduled",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
@@ -8462,7 +8527,7 @@
   },
   {
     "id": "history-0111",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN TAIPEI",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 台北",
     "type": "tour_show",
     "date": "2027-01-09",
     "year": 2027,
@@ -8480,10 +8545,15 @@
         "title": "中央社：YOASOBI前進台北大巨蛋　2027年1月連唱兩天",
         "url": "https://www.cna.com.tw/news/amov/202608310240.aspx",
         "scope": "2026-08-31 引用新聞稿的演出公告，支持兩晚日期與台北大巨蛋；不作實際演出或當下售票階段的證據。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "官方日程與中央社公告支持排定日期及場館；截至 2026-10-09 尚未演出，不列為事後紀錄。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-09",
+    "verifiedAt": "2026-12-02",
     "status": "scheduled",
     "dateBasis": "official_schedule",
     "verificationScope": "官方日程與中央社公告支持排定日期及場館；截至 2026-10-09 尚未演出，不列為事後紀錄。",
@@ -8493,7 +8563,7 @@
   },
   {
     "id": "history-0112",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN TAIPEI",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 台北",
     "type": "tour_show",
     "date": "2027-01-10",
     "year": 2027,
@@ -8511,10 +8581,15 @@
         "title": "中央社：YOASOBI前進台北大巨蛋　2027年1月連唱兩天",
         "url": "https://www.cna.com.tw/news/amov/202608310240.aspx",
         "scope": "2026-08-31 引用新聞稿的演出公告，支持兩晚日期與台北大巨蛋；不作實際演出或當下售票階段的證據。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "官方日程與中央社公告支持排定日期及場館；截至 2026-10-09 尚未演出，不列為事後紀錄。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-09",
+    "verifiedAt": "2026-12-02",
     "status": "scheduled",
     "dateBasis": "official_schedule",
     "verificationScope": "官方日程與中央社公告支持排定日期及場館；截至 2026-10-09 尚未演出，不列為事後紀錄。",
@@ -8524,7 +8599,7 @@
   },
   {
     "id": "history-0110",
-    "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN SINGAPORE",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 新加坡",
     "type": "tour_show",
     "date": "2027-02-20",
     "year": 2027,
@@ -8537,10 +8612,15 @@
         "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN SINGAPORE",
         "url": "https://www.yoasobi-music.jp/live/55798",
         "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
+      },
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-05",
+    "verifiedAt": "2026-12-02",
     "status": "scheduled",
     "dateBasis": "official_schedule",
     "verificationScope": "已核對官方排定日期與場館；listed_past 未逐場取得事後演出證明。",
@@ -8690,26 +8770,36 @@
   },
   {
     "id": "history-0311",
-    "title": "超現實 at TOKYO DOME 現場音源發行預告",
-    "type": "release_announcement",
+    "title": "YOASOBI 5th ANNIVERSARY DOME LIVE 2024 “超現実” at TOKYO DOME",
+    "type": "live_album",
     "date": "2026-11-04",
     "year": 2026,
     "datePrecision": "day",
     "location": null,
     "venue": null,
-    "description": "2026-10-29 公告預定配信 2024-11-10 東京巨蛋 Day2 現場音源；截至 2026-10-30 尚未發行。",
+    "description": "2026-11-04 正式配信 2024-11-10 東京巨蛋第二晚的現場音源。全 27 軌，包含 Opening 與 Band Session。",
     "sources": [
       {
         "title": "アジアドーム＆スタジアムツアー「超惑星」開催記念！ 初の東京ドーム公演「超現実」のライブ音源を11/4(水)配信リリース！ さらに、書籍『はじめての』文庫発売を記念し、プロジェクト発の4曲のライブ映像を4日間連続公開！",
         "url": "https://www.yoasobi-music.jp/news/588092",
-        "scope": "僅核對本筆描述，不推定未刊載的歌單、成績或作品。"
+        "scope": "串流平台的正式發行日期與曲序，分開記錄演出日期。"
+      },
+      {
+        "title": "Apple Music：東京巨蛋「超現實」現場專輯",
+        "url": "https://music.apple.com/us/album/yoasobi-5th-anniversary-dome-live-2024-%E8%B6%85%E7%8F%BE%E5%AE%9F-at-tokyo-dome/6826993131",
+        "scope": "串流平台的正式發行日期與曲序，分開記錄演出日期。"
+      },
+      {
+        "title": "Spotify：「超現實」東京巨蛋現場專輯",
+        "url": "https://open.spotify.com/album/3JIymeKAqCtQidOcorfNpA",
+        "scope": "串流平台的正式發行日期與曲序，分開記錄演出日期。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-30",
-    "status": "scheduled",
-    "dateBasis": "來源正文明載；公告日與事件日分開",
-    "verificationScope": "僅核對本筆描述，不推定未刊載的歌單、成績或作品。",
+    "verifiedAt": "2026-12-02",
+    "status": "released",
+    "dateBasis": "官方發行公告與 Apple Music 日期一致",
+    "verificationScope": "串流平台的正式發行日期與曲序，分開記錄演出日期。",
     "conflictNotes": [],
     "showIds": [],
     "setlistIds": []
@@ -8749,16 +8839,21 @@
     "datePrecision": "day",
     "location": null,
     "venue": null,
-    "description": "官方宣布 10/29 至 11/1 連續公開〈海のまにまに〉、〈セブンティーン〉、〈好きだ〉、〈ミスター〉現場影片；10/31 與 11/1 仍屬預告，不當作已公開。",
+    "description": "官方安排 10/29 至 11/1 公開〈海のまにまに〉、〈セブンティーン〉、〈好きだ〉與〈ミスター〉的現場影片。四支影片現已可從各自歌曲頁觀看。",
     "sources": [
       {
         "title": "アジアドーム＆スタジアムツアー「超惑星」開催記念！ 初の東京ドーム公演「超現実」のライブ音源を11/4(水)配信リリース！ さらに、書籍『はじめての』文庫発売を記念し、プロジェクト発の4曲のライブ映像を4日間連続公開！",
         "url": "https://www.yoasobi-music.jp/news/588092",
         "scope": "僅核對本筆描述，不推定未刊載的歌單、成績或作品。"
+      },
+      {
+        "title": "YOASOBI 官方：〈ミスター〉大阪現場影片",
+        "url": "https://www.youtube.com/watch?v=FHxUZlaKCTs",
+        "scope": "僅核對本筆描述，不推定未刊載的歌單、成績或作品。"
       }
     ],
     "verified": true,
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-02",
     "status": "documented",
     "dateBasis": "來源正文明載；公告日與事件日分開",
     "verificationScope": "僅核對本筆描述，不推定未刊載的歌單、成績或作品。",
@@ -8814,6 +8909,245 @@
     "status": "documented",
     "dateBasis": "來源正文明載；公告日與事件日分開",
     "verificationScope": "僅核對本筆描述，不推定未刊載的歌單、成績或作品。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0316",
+    "title": "KILLA",
+    "type": "digital_single",
+    "date": "2026-11-11",
+    "year": 2026,
+    "datePrecision": "day",
+    "location": null,
+    "venue": null,
+    "description": "魔猫よあ小說改編曲正式配信，由 Ayase 作詞作曲、ツミキ與 Ayase 編曲。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+        "url": "https://www.yoasobi-music.jp/news/588500",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "released",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0317",
+    "title": "KILLA 大阪現場影片公開",
+    "type": "video_publication",
+    "date": "2026-11-11",
+    "year": 2026,
+    "datePrecision": "day",
+    "location": null,
+    "venue": null,
+    "description": "發布「超惑星」京セラドーム大阪場的〈KILLA〉現場影片。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：〈KILLA〉正式配信與大阪現場影片",
+        "url": "https://www.yoasobi-music.jp/news/588500",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "documented",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0318",
+    "title": "KILLA 官方 MV 公開",
+    "type": "mv",
+    "date": "2026-11-28",
+    "year": 2026,
+    "datePrecision": "day",
+    "location": null,
+    "venue": null,
+    "description": "「擬態するメタ」完成結合實拍與動畫的官方 MV。",
+    "sources": [
+      {
+        "title": "THE FIRST TIMES：〈KILLA〉官方 MV 公開",
+        "url": "https://www.thefirsttimes.jp/news/0000927950/",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "documented",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0319",
+    "title": "第 77 屆 NHK 紅白歌合戰",
+    "type": "broadcast_performance",
+    "date": "2026-12-31",
+    "year": 2026,
+    "datePrecision": "day",
+    "location": "日本・東京都渋谷區",
+    "venue": "NHK Hall",
+    "description": "11/13 公布出場名單，YOASOBI 確定參加。活動仍為預定，本站尚未收錄演唱曲目。",
+    "sources": [
+      {
+        "title": "NHK：第 77 屆紅白日期與會場",
+        "url": "https://www.event.nhk.or.jp/e-portal/detail.html?id=4676",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      },
+      {
+        "title": "Skream!：第 77 屆 NHK 紅白出場名單",
+        "url": "https://skream.jp/news/2026/11/kouhaku_77.php",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "scheduled",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0320",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 中國香港",
+    "type": "tour_show",
+    "date": "2027-01-21",
+    "year": 2027,
+    "datePrecision": "day",
+    "location": "中國香港",
+    "venue": "AsiaWorld-Arena",
+    "description": "官方公布的海外預定場次。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "scheduled",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0321",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 中國香港",
+    "type": "tour_show",
+    "date": "2027-01-22",
+    "year": 2027,
+    "datePrecision": "day",
+    "location": "中國香港",
+    "venue": "AsiaWorld-Arena",
+    "description": "官方公布的海外預定場次。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "scheduled",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0322",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 澳洲・墨爾本",
+    "type": "tour_show",
+    "date": "2027-03-17",
+    "year": 2027,
+    "datePrecision": "day",
+    "location": "澳洲・墨爾本",
+    "venue": "Rod Laver Arena",
+    "description": "官方公布的海外預定場次。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "scheduled",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0323",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 澳洲・雪梨",
+    "type": "tour_show",
+    "date": "2027-03-19",
+    "year": 2027,
+    "datePrecision": "day",
+    "location": "澳洲・雪梨",
+    "venue": "AFTERPAY ARENA",
+    "description": "官方公布的海外預定場次。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "scheduled",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
+    "conflictNotes": [],
+    "showIds": [],
+    "setlistIds": []
+  },
+  {
+    "id": "history-0324",
+    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星” · 韓國・高陽",
+    "type": "tour_show",
+    "date": "2027-04-17",
+    "year": 2027,
+    "datePrecision": "day",
+    "location": "韓國・高陽",
+    "venue": "高陽綜合運動場",
+    "description": "官方公布的海外預定場次。",
+    "sources": [
+      {
+        "title": "YOASOBI 官方：「超惑星」巡演高陽最終場及完整海外日程",
+        "url": "https://www.yoasobi-music.jp/news/588606",
+        "scope": "僅核對所列發行、影片或活動資訊。"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-02",
+    "status": "scheduled",
+    "dateBasis": "來源明載日期",
+    "verificationScope": "僅核對所列發行、影片或活動資訊。",
     "conflictNotes": [],
     "showIds": [],
     "setlistIds": []

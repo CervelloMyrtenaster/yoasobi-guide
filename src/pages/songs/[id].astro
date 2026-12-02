@@ -22,6 +22,7 @@ const research=songResearch.find(r=>r.data.songId===song.id);
 for(const id of Object.keys(songLyrics))if(!songs.some(s=>s.id===id))throw new Error(`學習檔找不到歌曲：${id}`);
 const original = d.versionOf ? songs.find(s=>s.id===d.versionOf) : undefined;
 const versions = songs.filter(s=>s.data.versionOf === (d.versionOf??song.id) && s.id!==song.id);
+const liveAlbums = releases.filter(r=>r.data.kind==='live-album' && r.data.tracks.some(t=>t.songId===song.id));
 const albumSongs = [...new Map(releases.filter(r=>d.releaseIds.includes(r.id)).flatMap(r=>{const index=r.data.tracks.findIndex(t=>t.songId===song.id);return r.data.tracks.filter((_,i)=>Math.abs(i-index)<=2&&i!==index).map(t=>songs.find(s=>s.id===t.songId));}).filter(s=>s && s.data.kind!=='interlude').map(s=>[s!.id,s!])).values()].slice(0,4);
 const names = { official: '官方譯名', editorial: '編輯譯名', common: '通稱' };
 const liveVideos = d.videos.filter(v=>v.kind==='live');
@@ -37,7 +38,8 @@ const setlists = concerts.filter(c=>c.data.setlist.some(t=>t.songId===song.id)).
   </div>
   <dl class="metadata song-metadata">
     <dt>發行日期</dt><dd><time datetime={d.releaseDate}>{d.releaseDate}</time></dd>
-    <dt>收錄 EP</dt><dd>{d.releaseIds.length ? d.releaseIds.map(id => <a href={path(`releases/${id}/`)}>{releases.find(r => r.id === id)?.data.title}</a>) : 'EP 系列之外的發行；詳見本頁背景與發行紀錄。'}</dd>
+    <dt>發行與收錄</dt><dd>{d.releaseIds.length ? d.releaseIds.map(id => <a href={path(`releases/${id}/`)}>{releases.find(r => r.id === id)?.data.title}</a>) : 'EP 系列之外的發行；詳見本頁背景與發行紀錄。'}</dd>
+    {liveAlbums.length>0 && <><dt>現場音源收錄</dt><dd>{liveAlbums.map(r=><a href={path(`releases/${r.id}/#song-${song.id}`)}>{r.data.title}</a>)}</dd></>}
     <dt>原作／創作素材</dt><dd>{d.sourceWorks.state === 'known' ? d.sourceWorks.items.map(w => <p>{w.url ? <a href={w.url} target="_blank" rel="noopener noreferrer"><span lang="ja">{w.title}</span> ↗<span class="sr-only">（另開分頁）</span></a> : <span lang="ja">{w.title}</span>} {w.author && `／${w.author}`} <small>（{w.kind}）</small></p>) : d.sourceWorks.state === 'none' ? '翻唱／取樣既有歌曲，沒有另列小說原作。' : '官方資料未列獨立原作。'}</dd>
     <dt>Tie-in</dt><dd>{d.tieIns.state === 'known' ? d.tieIns.items.map(t => `${t.title}（${t.kind}）`).join('、') : d.tieIns.state === 'none' ? '無' : '目前來源未列合作資訊。'}</dd>
   </dl>
